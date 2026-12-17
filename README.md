@@ -1,18 +1,18 @@
 # Muse Skill: Recurring Browser Batches
 
-Skill buat AI agent untuk menjalankan tugas browser berulang terjadwal dengan aman: batch kecil, jeda yang sopan, dan laporan yang tidak bikin pemilik harus menagih.
+An AI-agent skill for running scheduled recurring browser tasks safely: small batches, polite gaps, and reports that never make the owner chase.
 
-## Yang dicakup skill ini
-- Batasi batch kecil per jalan, misalnya maksimal 10 tugas, dan hormati kunci review platform sebelum jalan lagi
-- Jadwalkan cek berkala dan diam saat tidak ada perubahan; laporkan saat batch jalan, saat dibayar, dan saat terblokir
-- Setiap laporan sebutkan saldo terakhir dan jam cek berikutnya, biar pemilik tidak menebak-nebak apakah jadwalnya hidup
-- Berhenti dan eskalasi saat login, captcha, atau verifikasi memblokir dua kali berturut-turut; jangan coba login berulang-ulang
-- Jangan pernah bayar deposit atau biaya untuk membuka tugas terkunci sebelum syarat resminya jelas
-- Penarikan uang selalu dilakukan pemilik sendiri; alamat wallet tidak pernah lewat chat
-- Cek aturan resmi platform sebelum menyarankan akun pengganti, level, atau syarat pencairan
+## What this skill covers
+- Cap each run small, for example 10 tasks max, and respect the platform's review lock before running again
+- Schedule periodic checks and stay quiet when nothing changed; report when a batch runs, when it pays, and when it is blocked
+- Every report states the latest balance and the next check time, so the owner never guesses whether the schedule is alive
+- Stop and escalate when login, captcha, or verification blocks twice in a row; never retry logins repeatedly
+- Never pay a deposit or fee to unlock tasks before the official requirement is clear
+- Withdrawals are always done by the owner; wallet addresses never travel through chat
+- Check the platform's official rules before suggesting a replacement account, a level, or payout requirements
 
-## Cara pakai
-Simpan file SKILL.md di folder skill agent kamu, lalu pasang jadwalnya sesuai batas platform yang kamu pakai.
+## How to use
+Save the SKILL.md file in your agent's skill folder, then set the schedule to the limits of the platform you use.
 
-## Catatan
-Ditulis dari pengalaman menjalankan batch tugas terjadwal beneran: yang bikin pemilik percaya bukan janjinya, tapi laporan saldo dan jam cek berikutnya yang selalu datang tanpa ditagih.
+## Notes
+Written from running real scheduled task batches: what builds the owner's trust is not the promise, it is the balance and next-check report arriving without being asked.
